@@ -32,11 +32,30 @@ export const Contact = () => {
       className="min-h-screen flex items-center justify-center py-20"
     >
       <RevealOnScroll>
-        <div className="px-4 w-full min-w-[300px] md:w-[500px] sm:w-2/3 p-6">
-          <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent text-center">
+        <div className="px-4 w-full min-w-[300px] md:w-[500px] sm:w-2/3 p-6 mx-auto">
+          <h2 className="text-3xl font-bold mb-6 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent text-center">
             {" "}
             Get In Touch
           </h2>
+          <div className="text-center mb-8">
+            <p className="text-gray-400 text-sm mb-2">
+              Feel free to reach out directly or send a message below:
+            </p>
+            <a
+              href="mailto:sharma.avin.s6@dc.tohoku.ac.jp"
+              className="text-blue-400 hover:text-blue-300 font-mono transition-colors block mb-2"
+            >
+              sharma.avin.s6@dc.tohoku.ac.jp
+            </a>
+            <a
+              href="https://www.linkedin.com/in/avinsharma-636b68359"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center text-xs text-gray-500 hover:text-blue-400 transition-colors"
+            >
+              <span>View LinkedIn Profile →</span>
+            </a>
+          </div>
           <form className="space-y-6" onSubmit={handleSubmit}>
             <div className="relative">
               <input
